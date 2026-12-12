@@ -1,4 +1,4 @@
-# Portable Infrastructure Lab
+# Portable Fedora Environment
 
 ## Overview
 
@@ -99,13 +99,13 @@ A three-copy model is implemented:
 
 Full repository backups are created using:
 
-git clone --mirror https://github.com/untagged-pixel/home-lab.git
+git clone --mirror https://github.com/untagged-pixel/portable-fedora-environment.git
 
 ### NAS Replication
 
 Backups are mirrored to NAS using robocopy:
 
-cd $HOME\github-backups\home-lab.git; git remote update; robocopy $HOME\github-backups "\bens_nas\my files\github-backups" home-lab.git /MIR
+cd $HOME\github-backups\portable-fedora-environment.git; git remote update; robocopy $HOME\github-backups "\bens_nas\my files\github-backups" portable-fedora-environment.git /MIR
 
 This ensures full history and redundancy across systems.
 
